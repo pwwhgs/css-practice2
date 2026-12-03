@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практическое задание CSS</title>
+
+    <style>
+        /* Общие стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        /* ЗАДАНИЕ 1: Система кнопок */
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin: 5px;
+        }
+
+        .btn-primary {
+            background-color: #007bff;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #0056b3;
+        }
+
+        .btn-secondary {
+            background-color: #6c757d;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background-color: #495057;
+        }
+
+        /* ЗАДАНИЕ 2: Меню навигации */
+
+        .navbar {
+            background-color: #343a40;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .nav-menu {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            background-color: #555;
+            color: #ffc107;
+        }
+
+        .nav-link.active {
+            background-color: #007bff;
+            color: white;
+        }
+
+        /* ЗАДАНИЕ 3: Специфичность CSS */
+
+        .card {
+            padding: 20px;
+            background-color: #e9ecef;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .card p {
+            color: #333;
+            font-size: 16px;
+        }
+
+        .card .highlight {
+            color: #dc3545;
+            font-weight: bold;
+        }
+
+        #special-text {
+            color: #007bff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Практическое задание по CSS</h1>
+        <p>Кнопки, навигация и специфичность CSS</p>
+    </header>
+
+    <main>
+
+        <!-- ЗАДАНИЕ 1 -->
+        <section>
+            <h2>Задание 1. Система кнопок</h2>
+            <p>Демонстрация кнопок с разными стилями и эффектами наведения.</p>
+
+            <button class="btn btn-primary">
+                Primary Button
+            </button>
+
+            <button class="btn btn-secondary">
+                Secondary Button
+            </button>
+        </section>
+
+        <!-- ЗАДАНИЕ 2 -->
+        <section>
+            <h2>Задание 2. Меню навигации</h2>
+            <p>Меню с использованием nav-link, hover и active.</p>
+
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Главная</a></li>
+                    <li><a href="#about" class="nav-link">О нас</a></li>
+                    <li><a href="#services" class="nav-link">Услуги</a></li>
+                    <li><a href="#contacts" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </section>
+
+        <!-- ЗАДАНИЕ 3 -->
+        <section>
+            <h2>Задание 3. Специфичность CSS</h2>
+            <p>Пример управления стилями без использования !important.</p>
+
+            <div class="card">
+                <p>Обычный текст внутри карточки.</p>
+
+                <p class="highlight">
+                    Этот текст выделен с помощью класса highlight.
+                </p>
+
+                <p id="special-text" class="highlight">
+                    Этот текст имеет ID и класс. Стиль определяется специфичностью селектора.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Практическая работа по HTML и CSS | GitHub Pages</p>
+    </footer>
+
+</body>
+</html>
